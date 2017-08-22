@@ -6,8 +6,16 @@ The toolkit walks you through the process of planning for a meetup, to what to d
 To successfully host a meetup, you will need to ensure that you check all these boxes before, during and after the event.
 
 # Resources:
-## [Hacks/Hackers Africa Meetup Registration Form](http://bit.ly/2w0Xcs6)
-## Hacks/Hackers logos and branding
+### [Hacks/Hackers Africa Meetup Registration Form](http://bit.ly/2w0Xcs6)
+### Hacks/Hackers logos and branding
+1. [HH Accra](https://drive.google.com/open?id=0B0yd9NmqxjWQZkR6N25kWENONW8)
+2. [HH Addis Ababa](https://drive.google.com/open?id=0B2XsHgPfMIdYLWdqNGN2VE9LZUE)
+3. [HH Dakar](https://drive.google.com/open?id=0B2XsHgPfMIdYMi1Ua0JPaGdhQVE)
+4. [HH Dar es Salaam](https://drive.google.com/open?id=0B0yd9NmqxjWQdV9ib0pPSXZlQ00)
+5. [HH Kampala](https://drive.google.com/open?id=0B2XsHgPfMIdYaFZoazVoRXIwazQ)
+6. [HH Lagos](https://drive.google.com/open?id=0B2XsHgPfMIdYNGxpajBPNzJkOEE)
+7. [HH Nairobi](https://drive.google.com/open?id=0B2XsHgPfMIdYdlpwWHEyeFdLYTg)
+8. [HH Africa](https://drive.google.com/open?id=0B0yd9NmqxjWQZ0hXamZPWGp0cVk)
 ## Photos Drive
 ## Sample Thank you note
 ## Feedback form
