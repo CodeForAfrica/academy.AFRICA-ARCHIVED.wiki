@@ -6,7 +6,7 @@ The toolkit walks you through the process of planning for a meetup, to what to d
 To successfully host a meetup, you will need to ensure that you check all these boxes before, during and after the event.
 
 # Resources:
-## [Hacks/Hackers Africa Meetup Registration Form](https://goo.gl/forms/tzKQN5b8pYAxfdkD3)
+## [Hacks/Hackers Africa Meetup Registration Form](http://bit.ly/2w0Xcs6)
 ## Hacks/Hackers logos and branding
 ## Photos Drive
 ## Sample Thank you note
