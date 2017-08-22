@@ -1,10 +1,10 @@
 Here’s a quick walk through outreach efforts to ensure the local community is aware of your upcoming meetup. The guide covers what to do before and during a meetup.
 
 # Before the event:
-### 1. Use this RSVP form to collect event RSVPs.
+### 1. Use this [Hacks/Hackers meetup RSVP FORM](http://bit.ly/2w0Xcs6) to collect event RSVPs.
 ### 2.Event Posters and social media cards
-      Use this template to create the event poster (add link to Adobe spark)
-      Use this template to add the speakers profiles and share on social media (add link)
+Use this template to create the event poster (add link to Adobe spark)
+Use this template to add the speakers' profiles and share on social media (add link)
 ### 3.Digital Marketing/ Social Media Campaign
     A week before the event. Tag the guests and top influencers in your local meetup community on social media posts. You 
     can also share the event announcement on:
