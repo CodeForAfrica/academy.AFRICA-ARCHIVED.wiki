@@ -1,10 +1,31 @@
 _This is a set of resources to help you run StoryLab Academy hacks/hackers monthly meetups from planning to publishing a post-event post. Feel free to seek further clarifications from any of the Academy team:  Lillian Nduati, Academy Programme Manager at lillian@codeforafrica.org_
-
-# Resources:
+## Meetup Planning Checklist:
+### About the meetup: 
+* Identify a topic/theme for the event
+* Choose an appropriate date for the event
+* Shortlist potential speakers during the meetup
+* Invite and confirm the speakers' attendance
+* Set the event's agenda
+* Target attendees 15 to 40 pax
+### Logistics
+* Select and confirm a suitable venue.
+* Identify and confirm a caterer for the event.
+* If hosting a large group, confirm A/V for the event (Camera, PA system, and Projector)
+### Communications and outreach
+* Use these template to create the event poster
+* Write an official invitation email to your local community which includes the event details(Agenda, brief speaker bios) and RSVP form
+* Share the event poster and details on your google group and social media, remember to use your city's hashtag.eg. #HHNBO for Nairobi
+* Post the event on Slack, Facebook, Twitter 
+* Create the event on the Hack/Hackers Facebook page
+### During the event
+* Ensure you have (Camera, PA system, and Projector)
+* Arrange the venue seating, branding, access and catering
+* Print hard copy registration forms
+### Resources:
 ### Meetup Organizer’s checklist
 ### [Hacks/Hackers Africa Meetup Registration Form](http://bit.ly/2w0Xcs6)
 ### [Hacks/Hackers Event Budget ](https://docs.google.com/a/codeforafrica.org/spreadsheets/d/1pgV1LFCs_-9Znoi9kFCEzYAlHtTa0rohOLEi0F1DkSE/edit?usp=sharing)
-### Communications/Outreach Guide
+### [Communications/Outreach Guide](https://github.com/CodeForAfrica/Academy/wiki/Hacks-Hackers-Organizers-Communications-and-Outreach-Guide)
 ### Hacks/Hackers logos and branding
 1. [HH Accra](https://drive.google.com/open?id=0B0yd9NmqxjWQZkR6N25kWENONW8)
 2. [HH Addis Ababa](https://drive.google.com/open?id=0B2XsHgPfMIdYLWdqNGN2VE9LZUE)
