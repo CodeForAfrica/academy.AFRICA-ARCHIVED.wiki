@@ -8,7 +8,7 @@ Use this template to add the speakers' profiles and share on social media (add l
 ### 3.Digital Marketing/ Social Media Campaign
 A week before the event share the event details and RSVP form on:
 * Email with members of you city chapter 
-* Slack: Hack/Hackers Africa channel
+* Slack: Hacks/Hackers Africa channel
 * Facebook: Hacks/Hackers Africa page and Tag the guests and top influencers in your local meetup community
 * Twitter: Using your city's hashtag. eg. #HHNBO for Hacks/Hackers Nairobi and Tag the guests and top influencers in your local meetup community  
 ### 4. Send a reminder on the morning of the event. (Link Reminder template)
