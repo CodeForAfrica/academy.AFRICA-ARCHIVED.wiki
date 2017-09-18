@@ -2,12 +2,12 @@ _This is a checklist to help you run StoryLab Academy trainings in different J-s
 
 ## Resources
 JSchool [Partner letter](https://docs.google.com/document/d/16KXq2K9-zbidyWlrl9uJk7mKk5w9uysch-OFQnGvHmQ/edit) | University [MOU template](https://docs.google.com/document/d/18u-SLUmXLALW1nqVDZ9x1YIshUtCCn4_AdXM56L1krA/edit) | StoryLab Academy Signup/Registration Forms in [English](http://bit.ly/StoryLabAcademy2017) and [French](http://bit.ly/LacademieStoryLab2017) | Photos drive | [Training Modules](https://drive.google.com/drive/u/2/folders/0B9eMdKxviHj5Z2VJZjJCNlI2SzA): Make a copy of these training decks. |
-[ StoryLab Academy website](https://academy.codeforafrica.org/) | [StoryLab Academy Online Course](http://courses.academy.africa/) | [RSVP Form](http://bit.ly/2vAlXua)
+[ StoryLab Academy website](https://academy.codeforafrica.org/) | [StoryLab Academy Online Course](http://courses.academy.africa/) | [RSVP Form](http://bit.ly/2vAlXua) | Logos
 
 TRAINING CHECKLIST:
 ## Before a training:
 1. Identify Partners
->** Identify prospective partner newsrooms and J-schools in your city.**
+>**Identify prospective partner newsrooms and J-schools in your city.**
 >* The newsrooms and journalism schools should have adequate numbers to justify a training. Tier 1 journalism schools can provide upto 300 students, while Tier 2 J-Schools provide upto 150 students.
 >* Update the Newsrooms and J-Schools information on the corresponding links. 
 >* Create a compelling case for a potential partner to share with the institution that align the Academy’s values with the partner’s mission, vision, audiences, and challenges.
@@ -41,7 +41,7 @@ TRAINING CHECKLIST:
 
 ## During the training
 >**1. Training / Workshop Registration:**
-In order to ensure we’re capturing standard information about all our participants, please use this [RSVP form](http://bit.ly/2vAlXua)to capture data on any pieces of training/workshops or academy activities.
+In order to ensure we’re capturing standard information about all our participants, please use this [RSVP form](http://bit.ly/2vAlXua) to capture data on any pieces of training/workshops or academy activities.
 
 >**2. Marketing / Social Media Outreach**
 >During the training, encourage participants to share the experience and photos on social media with the hashtag #StoryLabAcademy.
