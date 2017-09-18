@@ -19,16 +19,14 @@ For the Headline use power words or grand pronouncements eg: “ It Just Got Har
 
 You can use [this tool](http://coschedule.com/headline-analyzer) to check and balance the length and sentiment of your headlines as you build upon the headline content.
 ## 2. Images
-
-###Cover Image
+## Cover Image
 The cover image serves as your story’s ambassador everywhere. Other images used in the post should be thematically consistent as they serve to break up long text stretches.
 ![](https://cdn-images-1.medium.com/max/800/0*Yqbufqo4WPGQZZll.)
 * Use images in Landscape orientation and not portrait. 
 * Adjust Image brightness and contrast before uploading to ensure they are clear and depict the intended message. For instance, correct brightness of images taken in dark rooms.
 * Identify a focal point to place the image that relates to the text.
 * Caption all images used.
-
-###Image sources:
+## Image sources:
 * Here’s a link to our [Photos repo](https://drive.google.com/drive/folders/0AAknm1-wvKf2Uk9PVA) where we update photos taken during different StoryLab Academy events.
 * You can also access creative commons-licenced stock photos on [findaphoto](http://finda.photo/) or [Unsplash](https://unsplash.com/)
 * You can also emblazon the story’s headline across the opening image.
@@ -72,7 +70,7 @@ _[Code for Africa](https://codeforafrica.org/), the continent’s largest #OpenD
 
 
 ## StoryLab Academy Posts Boilerplate
-Include this image ![The Partners](https://cdn-images-1.medium.com/max/800/1*Utw28do3oFSm5mYvvtYA0A.png)
+Include this image![The Partners](https://cdn-images-1.medium.com/max/800/1*Utw28do3oFSm5mYvvtYA0A.png)
 
 _Code for Africa (CfA) is the continent’s largest federation of data journalism and civic technology laboratories, with labs in four countries and affiliates in a further six countries. CfA manages the $1m/year [innovateAFRICA.fund](http://innovateafrica.fund/) and $500,000/year [impactAFRICA.fund](http://impactafrica.fund/), as well as key digital democracy resources such as the [openAFRICA.net](http://openafrica.net/) data portal and the [GoToVote](http://gottovote.cc/) election toolkit. CfA’s labs also incubate a series of trendsetting initiatives, including the [PesaCheck](https://pesacheck.org/) fact-checking initiative in East Africa, the continental [africanDRONE](http://africandrone.net/) network, and the [African Network of Centres for Investigative Reporting](http://investigativecenters.org/) (ANCIR) that spearheaded Panama Papers probes across the continent.CfA is an initiative of the [International Center for Journalists](http://www.icfj.org/) (ICFJ)._
 
