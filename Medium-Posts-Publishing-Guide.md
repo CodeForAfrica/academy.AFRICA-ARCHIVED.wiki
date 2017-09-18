@@ -55,7 +55,7 @@ Here’s an example which includes more information about the writer on the post
 ![](https://drive.google.com/open?id=0B2XsHgPfMIdYRXJ1OWR2WDA0Rjg)
 
 ### Partners Information
-**Use this standard partner information (In italics) as is at the end of each post depending on what the post is about: **
+**Use this standard partner information (In italics) as is at the end of each post depending on what the post is about:**
 
 ## Hacks/Hackers Posts
 Include this image ![The Partners](https://cdn-images-1.medium.com/max/800/1*Utw28do3oFSm5mYvvtYA0A.png)
