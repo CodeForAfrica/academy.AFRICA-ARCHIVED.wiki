@@ -59,6 +59,7 @@ Here’s an example which includes more information about the writer on the post
 
 ## Hacks/Hackers Posts
 Include this image ![The Partners](https://cdn-images-1.medium.com/max/800/1*Utw28do3oFSm5mYvvtYA0A.png)
+
 _The worlds of hackers and journalists are coming together, as reporting goes digital and Internet companies become media empires._
 
 _Journalists call themselves “hacks,” someone who can churn out words in any situation. Hackers use the digital equivalent of duct tape to whip out code._
@@ -69,7 +70,8 @@ _[Code for Africa](https://codeforafrica.org/), the continent’s largest #OpenD
 
 
 ## StoryLab Academy Posts Boilerplate
-Include this image ![The Partners](https://cdn-images-1.medium.com/max/800/1*Utw28do3oFSm5mYvvtYA0A.png):
+Include this image ![The Partners](https://cdn-images-1.medium.com/max/800/1*Utw28do3oFSm5mYvvtYA0A.png)
+
 _Code for Africa (CfA) is the continent’s largest federation of data journalism and civic technology laboratories, with labs in four countries and affiliates in a further six countries. CfA manages the $1m/year [innovateAFRICA.fund](http://innovateafrica.fund/) and $500,000/year [impactAFRICA.fund](http://impactafrica.fund/), as well as key digital democracy resources such as the [openAFRICA.net](http://openafrica.net/) data portal and the [GoToVote](http://gottovote.cc/) election toolkit. CfA’s labs also incubate a series of trendsetting initiatives, including the [PesaCheck](https://pesacheck.org/) fact-checking initiative in East Africa, the continental [africanDRONE](http://africandrone.net/) network, and the [African Network of Centres for Investigative Reporting](http://investigativecenters.org/) (ANCIR) that spearheaded Panama Papers probes across the continent.CfA is an initiative of the [International Center for Journalists](http://www.icfj.org/) (ICFJ)._
 
 _[Google News Lab](https://newslab.withgoogle.com/) empowers the creation of media that improves people’s lives. It’s mission is to collaborate with journalists and entrepreneurs everywhere to build the future of media with Google. It does this through product partnerships, media trainings, and programs that foster the development of the news industry as a whole. Google began its support for digital and data journalism in Africa in 2010 through intensive workshops and continues to offer newsroom-targeted trainings. It also supported innovateAFRICA’s predecessor, the [African News Innovation Challenge](http://africannewschallenge.org/), in 2012._
