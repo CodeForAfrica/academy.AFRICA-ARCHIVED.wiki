@@ -9,9 +9,11 @@ Why is this important? This helps you weave a coherent narrative around the meet
 ## 1. The headline, Sub-headline, and Cover image:
 This is how people determine if an article is worth their time. Before publishing ensure the headline, sub-headline and cover image are representative of the post’s theme and encourage people to read the post. 
 Here’s how a story looks in the medium newsfeed and on Twitter:
-![Twitter newsfeed](https://drive.google.com/open?id=0B2XsHgPfMIdYWXI2blowdUxfNUU)
-![Medium newsfeed](https://drive.google.com/open?id=0B2XsHgPfMIdYaFZGQ0gzeTFMNzA)
 
+![Medium Newsfeed](https://cdn-images-1.medium.com/max/800/0*E7RINA6KAPLJBlHU.)
+
+
+![Twitter Timeline](https://cdn-images-1.medium.com/max/800/0*E7RINA6KAPLJBlHU.)
 ### The headline should be short, catchy and in active tense.
 For the Headline use power words or grand pronouncements eg: “ It Just Got Harder To Lie To The Public: Introducing PesaCheck ” or headlines that use negative words like “stop”, “never”, and “don’t ever ____ again”
 
@@ -20,7 +22,7 @@ You can use [this tool](http://coschedule.com/headline-analyzer) to check and ba
 
 ###Cover Image
 The cover image serves as your story’s ambassador everywhere. Other images used in the post should be thematically consistent as they serve to break up long text stretches.
-![](https://drive.google.com/open?id=0B2XsHgPfMIdYTnVTX0ZhQ0M4MWM)
+![](https://cdn-images-1.medium.com/max/800/0*Yqbufqo4WPGQZZll.)
 * Use images in Landscape orientation and not portrait. 
 * Adjust Image brightness and contrast before uploading to ensure they are clear and depict the intended message. For instance, correct brightness of images taken in dark rooms.
 * Identify a focal point to place the image that relates to the text.
