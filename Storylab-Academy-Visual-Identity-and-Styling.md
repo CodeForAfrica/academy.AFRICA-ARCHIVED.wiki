@@ -39,7 +39,7 @@
 **Social Media Posters and Image Sizes.**
 >The templates on Spark, contain optimized social media cards which are excellent for Facebook, Twitter and other social platforms.
 >The shared templates include standardized color schemes which create a great contrast between text and the images
->The photos repo, which we are updating weekly, contains images with very little, to no “clutter” which are an >excellent way to communicate any message in seconds.
+>The photos repo, which we are updating weekly, contains images with very little, to no “clutter” which are an excellent way to communicate any message in seconds.
 
 **Typography:**
 Font style: Cabin Sketch
