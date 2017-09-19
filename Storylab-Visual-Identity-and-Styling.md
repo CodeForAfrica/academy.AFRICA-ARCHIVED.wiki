@@ -11,7 +11,7 @@
 
 **LOGOS:** 
 >All StoryLab Academy logos are available here:
->When using this logos to create any forms of artwork/posters ensure that you:
+>When using these logos to create any forms of artwork/posters, ensure that you:
 * Use the black version of the logo over a white background as your default. 
 * Keep adequate white space around the logo. At any size, there should be half a logo’s-width of white space between the logo and any other object or border.
 * Use the SVG logo whenever possible. It has a small file size and renders well at any scale. PNG is an acceptable fallback if the format of your document doesn’t support SVG.
