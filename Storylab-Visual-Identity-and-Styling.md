@@ -10,7 +10,7 @@
 >Our brand communicates our core values and it helps us build trust with our partners, increase community engagement, foster input and contributions and build towards our mission.
 
 **LOGOS:** 
->All StoryLab Academy logos are available here:  
+>All StoryLab Academy logos are available [here](https://drive.google.com/drive/folders/0BxxsGWLSSbD-Q3g0SU1WbEJBNG8):  
 
 >When using these logos to create any forms of artwork/posters, ensure that you:
 * Use the black version of the logo over a white background as your default. 
