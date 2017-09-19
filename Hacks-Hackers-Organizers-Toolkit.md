@@ -31,4 +31,4 @@ Lillian Nduati, Academy Programme Manager at lillian@codeforafrica.org_
 Hacks/Hackers logos and branding : [HH Accra](https://drive.google.com/open?id=0B0yd9NmqxjWQZkR6N25kWENONW8) |[HH Addis Ababa](https://drive.google.com/open?id=0B2XsHgPfMIdYLWdqNGN2VE9LZUE) |[HH Dakar](https://drive.google.com/open?id=0B2XsHgPfMIdYMi1Ua0JPaGdhQVE) | [HH Dar es Salaam](https://drive.google.com/open?id=0B0yd9NmqxjWQdV9ib0pPSXZlQ00) | [HH Kampala](https://drive.google.com/open?id=0B2XsHgPfMIdYaFZoazVoRXIwazQ) | [HH Lagos](https://drive.google.com/open?id=0B2XsHgPfMIdYNGxpajBPNzJkOEE) | [HH Nairobi](https://drive.google.com/open?id=0B2XsHgPfMIdYdlpwWHEyeFdLYTg)| [HH Africa](https://drive.google.com/open?id=0B0yd9NmqxjWQZ0hXamZPWGp0cVk)|
 
 [Photos Drive](https://docs.google.com/a/codeforafrica.org/spreadsheets/d/1pgV1LFCs_-9Znoi9kFCEzYAlHtTa0rohOLEi0F1DkSE/edit?usp=sharing)
-Feedback form | Sample thank you note|Post event write-up Publishing Guide 
+Feedback form | Sample thank you note|[Post event write-up publishing guide](https://github.com/CodeForAfrica/Academy/wiki/Medium-Posts-Publishing-Guide) 
