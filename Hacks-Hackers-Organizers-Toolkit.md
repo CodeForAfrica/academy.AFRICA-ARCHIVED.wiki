@@ -12,7 +12,7 @@ _This is a set of resources to help you run StoryLab Academy hacks/hackers month
 * Identify and confirm a caterer for the event.
 * If hosting a large group, confirm A/V for the event (Camera, PA system, and Projector)
 ### Communications and outreach
-* Use these template to create the event poster
+* Refer to this Style guide when creating the event's artwork/posters
 * Write an official invitation email to your local community which includes the event details(Agenda, brief speaker bios) and RSVP form
 * Share the event poster and details on your google group and social media, remember to use your city's hashtag.eg. #HHNBO for Nairobi
 * Post the event on Slack, Facebook, Twitter 
