@@ -25,7 +25,7 @@ Lillian Nduati, Academy Programme Manager at lillian@codeforafrica.org_
 * Use and encourage participants to use the hashtag #StoryLabACademy to share photos or event quotes on Social Media
 
 ### Resources:
-[Meetup Organizer’s checklist](https://github.com/HacksHackersAfrica/wiki/wiki/Organising-Meetings) |Hacks/Hackers Meetup [RSVP FORM](http://bit.ly/2w0Xcs6)|[Visual Styling guide](https://github.com/CodeForAfrica/Academy/wiki/Storylab-Visual-Identity-and-Styling)|
+[Meetup Organizer’s checklist](https://github.com/HacksHackersAfrica/wiki/wiki/Organising-Meetings) |Hacks/Hackers Meetup [RSVP FORM](http://bit.ly/2w0Xcs6)|[Visual Styling guide](https://github.com/CodeForAfrica/Academy/wiki/Storylab-Academy-Visual-Identity-and-Styling)|
 [Hacks/Hackers Event Budget Template](https://docs.google.com/a/codeforafrica.org/spreadsheets/d/1pgV1LFCs_-9Znoi9kFCEzYAlHtTa0rohOLEi0F1DkSE/edit?usp=sharing) |[Communications/Outreach Guide](https://github.com/CodeForAfrica/Academy/wiki/Hacks-Hackers-Organizers-Communications-and-Outreach-Guide)
 
 Hacks/Hackers logos and branding : [HH Accra](https://drive.google.com/open?id=0B0yd9NmqxjWQZkR6N25kWENONW8) |[HH Addis Ababa](https://drive.google.com/open?id=0B2XsHgPfMIdYLWdqNGN2VE9LZUE) |[HH Dakar](https://drive.google.com/open?id=0B2XsHgPfMIdYMi1Ua0JPaGdhQVE) | [HH Dar es Salaam](https://drive.google.com/open?id=0B0yd9NmqxjWQdV9ib0pPSXZlQ00) | [HH Kampala](https://drive.google.com/open?id=0B2XsHgPfMIdYaFZoazVoRXIwazQ) | [HH Lagos](https://drive.google.com/open?id=0B2XsHgPfMIdYNGxpajBPNzJkOEE) | [HH Nairobi](https://drive.google.com/open?id=0B2XsHgPfMIdYdlpwWHEyeFdLYTg)| [HH Africa](https://drive.google.com/open?id=0B0yd9NmqxjWQZ0hXamZPWGp0cVk)|
