@@ -1,5 +1,5 @@
    _This is the StoryLab Academy’s styling guide, to help you through creating StoryLab Academy communications. 
-    Feel free to seek further clarifications from any of the Academy communications team:_ 
+    Feel free to seek further clarifications from any of the Academy communications team_ 
  # 
 
 **OUR VISUAL IDENTITY:**
