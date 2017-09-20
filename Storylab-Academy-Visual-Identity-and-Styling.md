@@ -1,7 +1,6 @@
    _This is the StoryLab Academy’s styling guide, to help you through creating StoryLab Academy communications. 
-    Feel free to seek further clarifications from any of the Academy team:  Lillian Nduati, Academy Programme 
-    Manager at lillian@codeforafrica.org_
-# 
+    Feel free to seek further clarifications from any of the Academy communications team:  
+ # 
 
 **OUR VISUAL IDENTITY:**
 >Our visual identity is a flexible system that helps you communicate clearly while building visual consistency across our work. It features a growing set of templates and guides you can use to meet common design needs — and save time in the process.
