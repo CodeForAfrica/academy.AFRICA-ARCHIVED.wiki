@@ -1,7 +1,7 @@
 Now that you are all set to submit a write-up after your event, here's a few points to help you through the next steps.  
 This guide will walk you through the important steps we take before publishing event write-ups on medium. You will need to create a medium account and then have the Code For Africa communications team, add you as a writer on the Hacks/Hackers Medium publication.
 
-# During the Event: Capture the Aha Moments: 
+# During the Event: Capture the "Aha Moments": 
 A lot is said during a meetup, however, In the course of the event, it’s important to identify the most interesting/insightful comments or facts raised which will form the basis/theme of the post-event write-up.
 Why is this important? This helps you weave a coherent narrative around the meetup’s theme.
 
