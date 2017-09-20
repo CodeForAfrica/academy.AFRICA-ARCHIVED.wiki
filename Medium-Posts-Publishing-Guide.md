@@ -49,7 +49,8 @@ Depending on the subject matter, it is important to include a call to action tow
 After including the call to action, add this standard boiler-plates to the text as they appear here:
 ### About the author
 Here’s an example which includes more information about the writer on the post. You can also include ways through which people can connect with you.
-![](https://drive.google.com/open?id=0B2XsHgPfMIdYRXJ1OWR2WDA0Rjg)
+
+![](https://cdn-images-1.medium.com/max/1600/0*4Zx4mtQ-ipxHkl44.)
 
 ### Partners Information
 **Use this standard partner information (In italics) as is at the end of each post depending on what the post is about:**
