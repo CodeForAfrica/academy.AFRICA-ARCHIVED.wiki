@@ -1,5 +1,5 @@
-Now that you are all set to submit a write-up after your event, here's a few points to help you through the next steps.  
-This guide will walk you through the important steps we take before publishing event write-ups on medium. You will need to create a medium account and then have the Code For Africa communications team, add you as a writer on the Hacks/Hackers Medium publication.
+Now that you are all set to submit a write-up after your event, here's a few pointers to help you through the next steps.  
+This guide will walk you through the important steps we take before publishing event write-ups on medium. You will need to create a medium account and then have the Code for Africa communications team, add you as a writer on the Hacks/Hackers Medium publication.
 
 # During the Event: Capture the "Aha Moments": 
 A lot is said during a meetup, however, In the course of the event, it’s important to identify the most interesting/insightful comments or facts raised which will form the basis/theme of the post-event write-up.
@@ -76,7 +76,7 @@ _[Google News Lab](https://newslab.withgoogle.com/) empowers the creation of med
 
 _The [World Bank Global Media Development Programme](http://africannewschallenge.org/) helps the media leverage digital technologies to strengthen its role as a driver of good governance. In Africa, this has included support for data-driven journalism training starting in 2011, as part of efforts to improve the media’s analytical capacity. The World Bank also works with African governments to help make data for decision making on development and economic issues more easily available to citizens and the media. The World Bank’s support has included co-funding for the [SudanData](http://sudandata.org/) to build statistical capacity and data literacy amongst journalists, as well as support for the [HURUmap initiative](http://hurumap.org/) to make census and demographic data more easily available to African newsrooms._
 
-Congratulations on writing this blogpost.You can now submit the post to the relevant publication for posting on medium
+Congratulations on writing this blogpost. You can now submit the post to the relevant publication for posting on medium.
 
 
 
