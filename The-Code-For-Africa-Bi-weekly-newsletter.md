@@ -30,7 +30,7 @@
 * >JSchool projects
 * >Projects from Academy / innovateAFRICA/impactAFRICA grantees 
 
-**>Hacks/Hackers: **
+**>Hacks/Hackers:**
 * >Meetups (#HHNBO, #HHDAR, #HHLOS, etc.)
 * >Upcoming Events 
 * >Sign up to your local H/H community.
@@ -39,7 +39,7 @@
 * >Pick this from the #jobsandopportunities Slack channel 
 * >Partner stories, highlights 
 
-**>Knowledge Section: **
+**>Knowledge Section:**
 * >Data Journalism benchmark stories from - Africa E.g the Naija Data Ladies FGM audio story
 * >Stories worth reading: A section on the new journalism techniques/ tools that CfA is seeding: 
 * >Viral News: social video + Buzzfeed approaches 
