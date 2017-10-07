@@ -29,5 +29,5 @@ _This is a set of resources to help you run StoryLab Academy hacks/hackers month
 
 Hacks/Hackers logos and branding : [HH Accra](https://drive.google.com/open?id=0B0yd9NmqxjWQZkR6N25kWENONW8) |[HH Addis Ababa](https://drive.google.com/open?id=0B2XsHgPfMIdYLWdqNGN2VE9LZUE) |[HH Dakar](https://drive.google.com/open?id=0B2XsHgPfMIdYMi1Ua0JPaGdhQVE) | [HH Dar es Salaam](https://drive.google.com/open?id=0B0yd9NmqxjWQdV9ib0pPSXZlQ00) | [HH Kampala](https://drive.google.com/open?id=0B2XsHgPfMIdYaFZoazVoRXIwazQ) | [HH Lagos](https://drive.google.com/open?id=0B2XsHgPfMIdYNGxpajBPNzJkOEE) | [HH Nairobi](https://drive.google.com/open?id=0B2XsHgPfMIdYdlpwWHEyeFdLYTg)| [HH Africa](https://drive.google.com/open?id=0B0yd9NmqxjWQZ0hXamZPWGp0cVk)|
 
-[Photos Drive](https://photos.app.goo.gl/5jUR869M96H8tI5B3)
+[Photos Drive](https://drive.google.com/drive/u/0/folders/0AAknm1-wvKf2Uk9PVA)
 Feedback form | Sample thank you note|[Post event write-up publishing guide](https://github.com/CodeForAfrica/Academy/wiki/Medium-Posts-Publishing-Guide) 
