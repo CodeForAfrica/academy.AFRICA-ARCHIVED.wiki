@@ -14,7 +14,7 @@ TRAINING CHECKLIST:
 
 2. MOUs and Contracts
 > * Update all relevant information on the Newsroom Partnership MOU or J-School Partner letter
-> * Share the updated documents with the CfA Academy Programme Manager:lillian@codeforafrica.org for review.
+> * Share the updated documents with the CfA Academy Programme Manager:lillian@codeforafrica.org (@nananduati on Slack) for review.
 > * Share the MOU or Partner letter with the Newsroom or JSchool and include a training schedule to finalize of the partnership.
 
 3. Training Planning Checklist
