@@ -2,7 +2,7 @@ This is a checklist to help you run StoryLab Academy trainings in different J-sc
 
 ## Resources
 JSchool [Partner letter](https://docs.google.com/document/d/16KXq2K9-zbidyWlrl9uJk7mKk5w9uysch-OFQnGvHmQ/edit) | University [MOU template](https://docs.google.com/document/d/18u-SLUmXLALW1nqVDZ9x1YIshUtCCn4_AdXM56L1krA/edit) | StoryLab Academy Signup/Registration Forms in [English](http://bit.ly/StoryLabAcademy2017) and [French](http://bit.ly/LacademieStoryLab2017) | [Photos drive](https://drive.google.com/drive/u/0/folders/0AAknm1-wvKf2Uk9PVA) | [Training Modules](https://drive.google.com/drive/u/2/folders/0B9eMdKxviHj5Z2VJZjJCNlI2SzA): Make a copy of these training decks. |
-[ StoryLab Academy website](https://academy.codeforafrica.org/) | [StoryLab Academy Online Course](http://courses.academy.africa/) | [RSVP Form](http://bit.ly/2vAlXua) | [Logos](https://drive.google.com/drive/u/0/folders/0B0yd9NmqxjWQS0d3MDZ1XzRHcjQ)
+[ StoryLab Academy website](https://academy.codeforafrica.org/) | [StoryLab Academy Online Course](http://courses.academy.africa/) | [RSVP Form](http://bit.ly/2vAlXua) | [Logos](https://drive.google.com/drive/u/0/folders/0B0yd9NmqxjWQS0d3MDZ1XzRHcjQ) | [Data Journalism Resources](https://docs.google.com/spreadsheets/d/1K1odkQmreScwYgrfipDqJTQ6tNnQdiKoM3aDBfodWuc/edit?usp=sharing)
 
 TRAINING CHECKLIST:
 ## Before a training:
