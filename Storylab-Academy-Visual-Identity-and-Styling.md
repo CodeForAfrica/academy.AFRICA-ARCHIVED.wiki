@@ -30,7 +30,7 @@
 **DESIGN TEMPLATES:**
 >**Images and Posters**
 >Images are an excellent way to communicate information.
->Here’s a quick guide to preparing Posters/artwork to use for artwork to be shared on Social Media. You can log >into this shared [Abobe Spark](https://spark.adobe.com) account, which contains the standard poster templates.
+>Here’s a quick guide to preparing Posters/artwork to use for artwork to be shared on Social Media. You can log >into this shared [Adobe Spark](https://spark.adobe.com) account, which contains the standard poster templates.
 * Spark login: editor@codeforafrica.org PASSWORD: BUfMosabalCoha4
 * Reusable [Photos Repo](https://drive.google.com/drive/folders/0B2XsHgPfMIdYeHFxYUVGd1hTdTg)
 * Artwork [Design Inspirations/Gallery](https://drive.google.com/drive/folders/0B2XsHgPfMIdYdUZUeW1oOFNWNUU)
