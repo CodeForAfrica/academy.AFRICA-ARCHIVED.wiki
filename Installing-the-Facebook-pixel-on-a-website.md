@@ -1,6 +1,7 @@
 The Facebook pixel is used to track website activity and run ads based on that activity.
 
-Requirements: 
+Here's all you need to know on the Facebook Pixel:
+
 **1. Facebook Pixel ID**
 Your pixel ID is the unique number assigned to your Facebook pixel. You can use this number in your pixel base code.
 
