@@ -18,6 +18,6 @@ Go to Facebook Ads Manager and select Pixels from the top menu. If the status is
 
 If your pixel status reports No Activity Yet, your pixel isn't working. Download the Pixel Helper to get more information, or get guidance on installing your pixel.
 
-5. How to access the Facebook Pixel.
+**5. How to access the Facebook Pixel.**
 The Pixel is ad account specific and can be accessed through the Code for Africa, Business Manager ad account on Facebook.
 
