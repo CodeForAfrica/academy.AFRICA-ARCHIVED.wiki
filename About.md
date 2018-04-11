@@ -1,5 +1,5 @@
 # About the Academy
-The Academy brings face-to-face training into partner newsrooms across Africa, and hosts public workshops at monthly Hacks/Hackers meet-ups. The Academy offers online courses and webinars, designed to teach just one tool or technique at a time, so participants can upgrade their skills at their own pace. The training is spearheaded by the continent’s largest digital journalism network, Code for Africa, with support from the Google News Lab and World Bank.
+The Academy brings face-to-face training into partner newsrooms and universities across Africa, and hosts public workshops at monthly Hacks/Hackers meet-ups. The Academy offers online courses and webinars, designed to teach just one tool or technique at a time, so participants can upgrade their skills at their own pace. The training is spearheaded by the continent’s largest digital journalism network, Code for Africa, with support from the Google News Lab and World Bank.
 This training is delivered in six key formats:  
 
 ## Academy | MOOC  
