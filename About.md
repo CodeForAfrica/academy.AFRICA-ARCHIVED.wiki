@@ -1,9 +1,9 @@
 # About the Academy
 The Academy brings face-to-face training into partner newsrooms across Africa, and hosts public workshops at monthly Hacks/Hackers meet-ups. The Academy offers online courses and webinars, designed to teach just one tool or technique at a time, so participants can upgrade their skills at their own pace. The training is spearheaded by the continent’s largest digital journalism network, Code for Africa, with support from the Google News Lab and World Bank.
-This training is delivered in five key formats:  
+This training is delivered in six key formats:  
 
 ## Academy | MOOC  
-Code for Africa, with support from Google News Lab and the World Bank’s Global Media Development Programme, have launched a Massive Open Online Course (MOOC) specifically designed for African journalists.
+The Massive Open Online Course (MOOC) is specifically designed for African journalists.
 
 The MOOC is free of charge, and launched with 47 lessons created by some of the world’s leading digital journalism experts. Structured around six initial courses, the lessons start with basic numeracy and continue to advanced subjects such as mapmaking and video production. The lessons are designed to help to speed up news gathering processes; improve journalists’ ability to check facts quickly; and provide the background necessary to produce charts, graphics and content for social sharing. Additional lessons offering new techniques or increasingly advanced skills are added on a regular basis.
 
