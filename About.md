@@ -1,16 +1,23 @@
-# About the StoryLab Academy
-The StoryLab Academy brings face-to-face training into partner newsrooms across Africa, and hosts public workshops at monthly Hacks/Hackers meet-ups. The Academy offers online courses and webinars, designed to teach just one tool or technique at a time, so participants can upgrade their skills at their own pace. The training is spearheaded by the continent’s largest digital journalism network, Code for Africa, with support from the Google News Lab and World Bank.
-This training is delivered in four key formats:
+# About the Academy
+The Academy brings face-to-face training into partner newsrooms across Africa, and hosts public workshops at monthly Hacks/Hackers meet-ups. The Academy offers online courses and webinars, designed to teach just one tool or technique at a time, so participants can upgrade their skills at their own pace. The training is spearheaded by the continent’s largest digital journalism network, Code for Africa, with support from the Google News Lab and World Bank.
+This training is delivered in five key formats:  
+
+## Academy | MOOC  
+Code for Africa, with support from Google News Lab and the World Bank’s Global Media Development Programme, have launched a Massive Open Online Course (MOOC) specifically designed for African journalists.
+
+The MOOC is free of charge, and launched with 47 lessons created by some of the world’s leading digital journalism experts. Structured around six initial courses, the lessons start with basic numeracy and continue to advanced subjects such as mapmaking and video production. The lessons are designed to help to speed up news gathering processes; improve journalists’ ability to check facts quickly; and provide the background necessary to produce charts, graphics and content for social sharing. Additional lessons offering new techniques or increasingly advanced skills are added on a regular basis.
+
+Lessons include concise tipsheets and practical exercises using Africa-specific data or scenarios for journalists to immediately try out new skills. Participants can tailor courses to their most pressing needs, by mixing and matching modules. Journalists who need help fast, while on deadline, are able to learn the exact tool they need in minutes.
 
 
-## StoryLab Academy | Masterclass
+## Academy | Masterclass
 These are monthly topic-specific masterclasses led by topic mentors and trainers drawn from a global pool of experts from intercontinental digital media, data journalism, civic media and civic technology networks. The StoryLab Academy Masterclass content is benchmarked on global best-of-breed on specific niche topics around the Academy’s core content, and aims to develop a specific skill-set among participants.  
 
 The Masterclasses are delivered as a one day off-site workshop in one of the Academy’s in-country Citizen Labs. The target participants are Intermediate - have the basic technical requirements required to implement the training. The Masterclass size is 20 people, who are hand-picked invitees from partner newsrooms, journalism schools or wider civic tech and media community who have applied and been selected to attend.
 These Masterclasses are held monthly in local pan-African in-country Citizen Labs in Kenya | Nigeria | South Africa | Tanzania  
 
 
-## StoryLab Academy | StorySprint
+## Academy | StorySprint
 Any great data journalism project is led by a great data journalism team. And a data team is usually composed of a mix of all or some of the following roles - journalist, photographer/videographer/video editor/drone pilot, data expert/data journalist/data editor/researcher, designer/illustrator/data-visualization expert, developer, project manager, media diplomat (to pitch the story).
 Most newsrooms are yet to have this ‘full’ data team, so a StorySprint team combines depending on the journalist’s project/story needed skill set, to take this story from concept/idea to publishable data project or data story in a couple of hours.  
 
@@ -21,14 +28,19 @@ The participants are drawn from previous Masterclasses or other StoryLab alumni 
 StorySprints are held over two days in the following local pan-African in-country Citizen Labs in Kenya | Nigeria | South Africa | Tanzania  
 
 
-## StoryLab Academy | Newsroom Visit
-A newsroom visit (brown-bag lunch) is an on-site 1.5 hr training on a specific tool (e.g Google Tools , e.g google Public Data Explorer), held in a StoryLab Academy partner newsroom. The minimum class size is 15 people per newsroom.
+## Academy | Newsroom Visit
+A newsroom visit (brown-bag lunch) is an on-site 1.5 hr training on a specific tool (e.g Google Tools , e.g google Public Data Explorer), held in an Academy partner newsroom. The minimum class size is 15 people per newsroom.
+
 These brown-bag lunch visits are meant to build on specific residual skill-sets in the newsroom and are designed in a gradual learning format that does not overwhelm participants with many tools at a time.  
 
 
-## StoryLab Academy | Hacks/Hackers Meetup
+## Academy | University Workshops  
+A university workshop is an on-site 1.5 to 2hr training on various relevant topics such as investigative journalism, verification, and data journalism held in an Academy partner university. The minimum class target size is 15 people per university. When the Academy launched, it aimed to forge five university partners: it currently has 12 across Africa. Three of these universities have incorporated the Academy’s curriculum into their journalism courses.  
+
+
+## Academy | Hacks/Hackers Meetup
 Hacks/Hackers Africa is the umbrella group for African chapters of Hacks/Hackers, where news pioneers experiment with ways to rewire the media.
 Journalists sometimes call themselves “hacks,” a tongue-in-cheek term for someone who can churn out words in any situation. Hackers use the digital equivalent of duct tape to whip out code.Hacks/Hackers tries to bridge those two worlds.  
 
-The StoryLab Academy holds Hacks/Hackers meet ups that bridge the two worlds together. These meetups are held monthly and are led by local pan-African Citizen Labs in Abuja | Cape Town | Casablanca | Dakar | Dar es Salaam | Durban | Freetown | Johannesburg | Kampala | Lagos | Nairobi | Yaounde
+The Academy holds Hacks/Hackers meet ups that bridge the two worlds together. These meetups are held monthly and are led by local pan-African Citizen Labs in Abuja | Cape Town | Casablanca | Dakar | Dar es Salaam | Durban | Freetown | Johannesburg | Kampala | Lagos | Nairobi | Yaounde
 Minimum participant numbers - 30 participants
