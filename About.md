@@ -35,7 +35,7 @@ These brown-bag lunch visits are meant to build on specific residual skill-sets 
 
 
 ## Academy | University Workshops  
-A university workshop is an on-site 1.5 to 2hr training on various relevant topics such as investigative journalism, verification, and data journalism held in an Academy partner university. The minimum class target size is 15 people per university. When the Academy launched, it aimed to forge five university partners: it currently has 12 across Africa. Three of these universities have incorporated the Academy’s curriculum into their journalism courses.  
+A university workshop is an on-site 1.5 to 2hr training on various topics such as investigative journalism, verification, multimedia storytelling, and data journalism held in an Academy partner university. The minimum class target size is 15 people per university. When the Academy launched, it aimed to forge five university partners: it currently has 12 across Africa. Three of these universities have incorporated the Academy’s curriculum into their journalism courses.  
 
 
 ## Academy | Hacks/Hackers Meetup
