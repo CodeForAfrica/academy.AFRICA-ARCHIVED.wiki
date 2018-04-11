@@ -29,7 +29,7 @@ StorySprints are held over two days in the following local pan-African in-countr
 
 
 ## Academy | Newsroom Visit
-A newsroom visit (brown-bag lunch) is an on-site 1.5 hr training on a specific tool (e.g Google Tools , e.g google Public Data Explorer), held in an Academy partner newsroom. The minimum class size is 15 people per newsroom.
+A newsroom visit (sometimes a brown-bag lunch) is an on-site 1.5 hr training on a specific tool (e.g Google Tools , e.g google Public Data Explorer), held in an Academy partner newsroom. The minimum session target size is 15 people per newsroom.
 
 These brown-bag lunch visits are meant to build on specific residual skill-sets in the newsroom and are designed in a gradual learning format that does not overwhelm participants with many tools at a time.  
 
