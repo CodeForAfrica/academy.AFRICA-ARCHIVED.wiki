@@ -7,13 +7,15 @@ The Massive Open Online Course (MOOC) is specifically designed for African journ
 
 The MOOC is free of charge, and launched with 47 lessons created by some of the world’s leading digital journalism experts. Structured around six initial courses, the lessons start with basic numeracy and continue to advanced subjects such as mapmaking and video production. The lessons are designed to help to speed up news gathering processes; improve journalists’ ability to check facts quickly; and provide the background necessary to produce charts, graphics and content for social sharing. Additional lessons offering new techniques or increasingly advanced skills are added on a regular basis.
 
-Lessons include concise tipsheets and practical exercises using Africa-specific data or scenarios for journalists to immediately try out new skills. Participants can tailor courses to their most pressing needs, by mixing and matching modules. Journalists who need help fast, while on deadline, are able to learn the exact tool they need in minutes.
+Lessons include concise tipsheets and practical exercises using Africa-specific data or scenarios for journalists to immediately try out new skills. Participants can tailor courses to their most pressing needs, by mixing and matching modules. Journalists who need help fast, while on deadline, are able to learn the exact tool they need in minutes.  
+
+The MOOC is accessible at [www.courses.academy.africa](https://courses.academy.africa)
 
 
 ## Academy | Masterclass
 These are monthly topic-specific masterclasses led by topic mentors and trainers drawn from a global pool of experts from intercontinental digital media, data journalism, civic media and civic technology networks. The StoryLab Academy Masterclass content is benchmarked on global best-of-breed on specific niche topics around the Academy’s core content, and aims to develop a specific skill-set among participants.  
 
-The Masterclasses are delivered as a one day off-site workshop in one of the Academy’s in-country Citizen Labs. The target participants are Intermediate - have the basic technical requirements required to implement the training. The Masterclass size is 20 people, who are hand-picked invitees from partner newsrooms, journalism schools or wider civic tech and media community who have applied and been selected to attend.
+The Masterclasses are delivered as a one day workshop hosted at one of the Academy’s in-country Citizen Labs. The target participants are Intermediate - have the basic technical requirements required to implement the training. The Masterclass size is 20 people, who are hand-picked invitees from partner newsrooms, journalism schools or wider civic tech and media community who have applied and been selected to attend.
 These Masterclasses are held monthly in local pan-African in-country Citizen Labs in Kenya | Nigeria | South Africa | Tanzania  
 
 
