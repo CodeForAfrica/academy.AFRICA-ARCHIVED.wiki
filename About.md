@@ -9,7 +9,7 @@ The MOOC is free of charge, and launched with 47 lessons created by some of the 
 
 Lessons include concise tipsheets and practical exercises using Africa-specific data or scenarios for journalists to immediately try out new skills. Participants can tailor courses to their most pressing needs, by mixing and matching modules. Journalists who need help fast, while on deadline, are able to learn the exact tool they need in minutes.  
 
-The MOOC is accessible at [www.courses.academy.africa](https://courses.academy.africa)
+The MOOC is accessible at [https://courses.academy.africa](https://courses.academy.africa)
 
 
 ## Academy | Masterclass
