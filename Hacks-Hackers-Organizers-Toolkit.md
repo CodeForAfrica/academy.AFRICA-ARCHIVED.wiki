@@ -1,4 +1,4 @@
-_This is a set of resources to help you run StoryLab Academy hacks/hackers monthly meetups from planning to publishing a post-event post. Feel free to seek further clarifications from any of the Academy team.
+This is a set of resources to help you run StoryLab Academy hacks/hackers monthly meetups from planning to publishing a post-event post. Feel free to seek further clarifications from any of the Academy team.
 ## Meetup Planning Checklist:
 ### When planning for the meetup: 
 * Identify a topic/theme for the event
