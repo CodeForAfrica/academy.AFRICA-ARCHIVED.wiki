@@ -22,6 +22,7 @@ This is a set of resources to help you run StoryLab Academy hacks/hackers monthl
 * Arrange the venue seating, branding, access and catering
 * Print hard copy registration forms or use electronic Google form registration at a dedicated registration desk
 * Use and encourage participants to use the hashtag #StoryLabACademy to share photos or event quotes on Social Media
+* After the event, do short videos of participants feedback about the meetup.
 
 ### Resources:
 [Meetup Organizer’s checklist](https://github.com/HacksHackersAfrica/wiki/wiki/Organising-Meetings) |Hacks/Hackers Meetup [RSVP FORM](http://bit.ly/2w0Xcs6)|[Visual Styling guide](https://github.com/CodeForAfrica/Academy/wiki/Storylab-Academy-Visual-Identity-and-Styling)|
